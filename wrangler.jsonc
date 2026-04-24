@@ -1,0 +1,19 @@
+{
+	"name": "company-role-trigger",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-04-24",
+	"observability": {
+		"enabled": true
+	},
+	"kv_namespaces": [
+		{
+			"binding": "SEEN_JOBS",
+			"id": "9915d78f9c83459da0ad0373f2b658b9"
+		}
+	],
+	"triggers": {
+		"crons": [
+			"*/5 * * * *"
+		]
+	}
+}
